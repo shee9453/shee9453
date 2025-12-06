@@ -50,19 +50,19 @@ Includes user authentication, sitter listing, booking flow, and clean responsive
 
 ### 🧘‍♀️ **Pilates Studio Landing Page**
 A modern, responsive landing page template for local studios and small businesses.  
-👉 Demo: *(넣을 URL 알려주면 추가함)*
+👉 Demo: https://pilates-landing-six.vercel.app/
 
 ---
 
 ### 🖥️ **Portfolio Website**
 React-based portfolio showcasing client work, UI components, and service pages.  
-👉 Demo: *(넣을 URL 알려주면 추가함)*
+👉 Demo: https://apt-landing.vercel.app/
 
 ---
 
 ## 📫 Contact
-- LinkedIn: *(네 링크드인 URL 넣기)*  
-- Email: *(넣고 싶은 이메일)*  
+- LinkedIn: https://www.linkedin.com/in/sh-jang-3a7333399/
+- Email: shee9453@gmail.com
 - GitHub: https://github.com/shee9453  
 
 ---
